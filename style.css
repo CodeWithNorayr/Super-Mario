@@ -1,0 +1,175 @@
+body {
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background: linear-gradient(135deg,#49aaaa,#205483);
+
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.title {
+  color: white;
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.gameBoard {
+  width: 800px;
+  padding: 20px;
+
+  border-radius: 20px;
+
+  background: rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(10px);
+
+  border: 2px solid rgba(255,255,255,0.2);
+}
+
+.player-information {
+  display: flex;
+  justify-content: space-around;
+
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+
+  margin-bottom: 20px;
+}
+
+#game {
+  width: 100%;
+  height: 450px;
+
+  position: relative;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  background: linear-gradient(
+    to top,
+    #1e8b32 0%,
+    #1e8b32 18%,
+    #6fd3ff 18%,
+    #6fd3ff 100%
+  );
+
+  border: 3px solid rgba(255,255,255,0.2);
+}
+
+#mario {
+  width: 45px;
+  height: 60px;
+
+  position: absolute;
+
+  background-image: url("mario.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  border-radius: 10px;
+
+  left: 50px;
+  bottom: 80px;
+
+  z-index: 100;
+
+  box-shadow: 0 0 15px gold;
+}
+
+.platform {
+  width: 120px;
+  height: 25px;
+
+  position: absolute;
+
+  background-image: url("platform-brick.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  border: 3px solid #4b2206;
+
+  border-radius: 6px;
+}
+
+.coin {
+  width: 30px;
+  height: 30px;
+
+  position: absolute;
+
+  border-radius: 50%;
+
+  background-image: url("coin.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  box-shadow:
+    0 0 10px gold,
+    0 0 20px orange;
+
+  animation: spin 0.5s linear infinite;
+}
+
+.enemy {
+  width: 40px;
+  height: 40px;
+
+  position: absolute;
+
+  background-image: url("enemies.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  border-radius: 50%;
+
+  box-shadow: 0 0 10px black;
+}
+
+.pipe {
+  width: 70px;
+  height: 90px;
+
+  position: absolute;
+
+  background-image: url("pipe.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  border-radius: 10px 10px 0 0;
+
+  border: 4px solid darkgreen;
+}
+
+.controllers-info {
+  margin-top: 20px;
+
+  text-align: center;
+
+  color: white;
+
+  font-size: 22px;
+  font-weight: bold;
+}
+
+@keyframes spin {
+
+  0% {
+    transform: rotateY(0deg);
+  }
+
+  100% {
+    transform: rotateY(360deg);
+  }
+}
